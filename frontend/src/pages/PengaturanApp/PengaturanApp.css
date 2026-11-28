@@ -1,0 +1,187 @@
+/* ===== Halaman Pengaturan Aplikasi (khusus admin) ===== */
+.pengaturan-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pengaturan-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.pengaturan-page .page-header h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+}
+
+.pengaturan-page .page-header p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  max-width: 640px;
+}
+
+.pengaturan-alert {
+  padding: 11px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.pengaturan-alert.success {
+  background-color: var(--success-bg);
+  color: var(--success-color);
+  border: 1px solid var(--success-border);
+}
+
+.pengaturan-alert.error {
+  background-color: var(--danger-bg);
+  color: var(--danger-color);
+  border: 1px solid var(--danger-border);
+}
+
+.pengaturan-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  max-width: 680px;
+}
+
+.pengaturan-card-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-bottom: 18px;
+}
+
+.pengaturan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pengaturan-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pengaturan-form .form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--secondary-color);
+}
+
+.pengaturan-form .form-group input {
+  padding: 10px 14px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+.pengaturan-form .form-group input:focus {
+  border-color: var(--primary-color);
+}
+
+.pengaturan-hint {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* Pratinjau mini header */
+.pengaturan-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pengaturan-preview > span {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pengaturan-preview-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--text-main);
+  font-size: 0.92rem;
+}
+
+.pengaturan-preview-logo {
+  font-size: 1.05rem;
+}
+.otoritas-intro {
+  font-size: 0.85rem;
+  color: #7c6a5f;
+  margin: 0 0 16px;
+  line-height: 1.55;
+}
+
+.otoritas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.otoritas-role-card {
+  border: 1px solid #f1d6cc;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fffdfb;
+}
+
+.otoritas-role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  color: #3a2318;
+}
+
+.otoritas-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.otoritas-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.83rem;
+  color: #5a473b;
+  cursor: pointer;
+}
+
+.otoritas-menu-item input {
+  accent-color: #e5471a;
+}
+
+.otoritas-defaults-note {
+  margin-top: 16px;
+  font-size: 0.76rem;
+  color: #b09c8f;
+  line-height: 1.6;
+}
+
+
+
+.pengaturan-card.otoritas-card {
+  max-width: 1200px;
+}

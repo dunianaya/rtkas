@@ -1,0 +1,141 @@
+/* ===== Top Menu Putih (statis penuh, bukan floating) ===== */
+.top-header {
+  position: sticky;
+  top: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: var(--header-h, 64px);
+  padding: 0 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  box-sizing: border-box;
+}
+
+.top-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.top-header-hamburger-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 1.15rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.top-header-hamburger-btn:hover {
+  background: #e2e8f0;
+}
+
+.top-header-brand-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.25;
+}
+
+.top-header-logo {
+  font-size: 1.6rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.top-header-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0f172a;
+  white-space: nowrap;
+}
+
+.top-header-rt-sub {
+  display: none !important;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #16a34a;
+  white-space: nowrap;
+}
+
+.top-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.top-header-view-toggle {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.top-header-view-toggle:hover {
+  background: #e2e8f0;
+}
+
+.top-header-user {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 140px;
+}
+
+.top-header-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background-color: #e65100;
+  border: 1px solid #e65100;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Layar kecil: rapi dan tidak tumpang tindih */
+@media (max-width: 640px) {
+  .top-header {
+    padding: 0 12px;
+    gap: 8px;
+  }
+
+  .top-header-title {
+    font-size: 0.88rem;
+  }
+
+  .top-header-user {
+    display: none;
+  }
+
+  .top-header-mode {
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+}

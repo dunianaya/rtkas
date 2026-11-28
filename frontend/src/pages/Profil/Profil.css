@@ -1,0 +1,137 @@
+/* ===== Halaman Pengaturan Profil ===== */
+.profil-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profil-page .page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.profil-page .page-header h2 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+}
+
+.profil-page .page-header p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+  max-width: 640px;
+}
+
+.profil-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .profil-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profil-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.profil-card-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-bottom: 18px;
+}
+
+.profil-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profil-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.profil-form .form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--secondary-color);
+}
+
+.profil-form .form-group input,
+.profil-form .form-group select {
+  padding: 10px 14px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.92rem;
+  color: var(--text-main);
+}
+
+.profil-form .form-group input:focus,
+.profil-form .form-group select:focus {
+  border-color: var(--primary-color);
+}
+
+.profil-hint {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.profil-readonly {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  background-color: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-md);
+}
+
+.profil-readonly div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.85rem;
+}
+
+.profil-readonly span {
+  color: var(--text-muted);
+}
+
+.profil-readonly strong {
+  color: var(--text-main);
+  text-align: right;
+}
+
+.profil-alert {
+  padding: 11px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.profil-alert.success {
+  background-color: var(--success-bg);
+  color: var(--success-color);
+  border: 1px solid var(--success-border);
+}
+
+.profil-alert.error {
+  background-color: var(--danger-bg);
+  color: var(--danger-color);
+  border: 1px solid var(--danger-border);
+}

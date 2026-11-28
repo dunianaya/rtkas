@@ -1,0 +1,129 @@
+.dashboard-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.stat-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.6rem;
+}
+
+.icon-blue {
+  background-color: #e5471a;
+}
+
+.icon-yellow {
+  background-color: #fffbeb;
+}
+
+.icon-purple {
+  background-color: #faf5ff;
+}
+
+.stat-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-top: 2px;
+}
+
+.stat-value.text-green {
+  color: var(--success-color);
+}
+
+.quick-actions-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.quick-actions-card h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-bottom: 16px;
+}
+
+.quick-action-btns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+
+.btn-action {
+  background-color: #f8fafc;
+  border: 1px solid var(--border-color);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  transition: all 0.2s;
+}
+
+.btn-action:hover {
+  background-color: #ffffff;
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.action-emoji {
+  font-size: 1.8rem;
+}
+
+.btn-action strong {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--secondary-color);
+}
+
+.btn-action small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ===== Section Grafik Ringkasan ===== */
+.section-charts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

@@ -1,0 +1,133 @@
+.emergency-banner-overlay {
+  position: fixed;
+  top: calc(var(--header-h) + 14px);
+  right: 20px;
+  z-index: 9999;
+  max-width: 480px;
+  width: calc(100% - 40px);
+  animation: slide-in 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.emergency-banner-card {
+  background-color: #7f1d1d;
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-alert), 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+  border: 2px solid #ef4444;
+  position: relative;
+  overflow: hidden;
+}
+
+.emergency-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.emergency-icon-flash {
+  font-size: 2.2rem;
+  animation: pulse-flash 1s infinite alternate;
+}
+
+@keyframes pulse-flash {
+  from {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px #f87171);
+  }
+  to {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 14px #ef4444);
+  }
+}
+
+.emergency-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #fecaca;
+  letter-spacing: 0.03em;
+}
+
+.emergency-time {
+  font-size: 0.8rem;
+  color: #fca5a5;
+}
+
+.emergency-content {
+  background-color: rgba(0, 0, 0, 0.25);
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+  font-size: 0.88rem;
+}
+
+.emergency-field {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.emergency-field .label {
+  color: #fca5a5;
+  font-size: 0.82rem;
+}
+
+.emergency-field .value.strong {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.emergency-field .value.highlight {
+  font-weight: 800;
+  color: #fef08a;
+}
+
+.emergency-field .value.italic {
+  font-style: italic;
+  color: #e2e8f0;
+}
+
+.wa-link {
+  color: #86efac;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.gps-link {
+  color: #e5471a;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.emergency-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-dismiss {
+  background-color: #ef4444;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.btn-dismiss:hover {
+  background-color: #dc2626;
+}

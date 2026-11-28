@@ -1,0 +1,219 @@
+.arisan-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.arisan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 20px;
+}
+
+.arisan-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: all 0.2s;
+}
+
+.arisan-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: #cbd5e1;
+}
+
+.arisan-card.selesai {
+  opacity: 0.82;
+  background-color: #f8fafc;
+}
+
+.arisan-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.arisan-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  line-height: 1.3;
+}
+
+.arisan-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.arisan-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.arisan-stat {
+  background-color: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  text-align: center;
+}
+
+.arisan-stat .lbl {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.arisan-stat .val {
+  display: block;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-top: 4px;
+}
+
+.arisan-stat .val.gold {
+  color: #d97706;
+}
+
+.peserta-section-title {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+
+.peserta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.peserta-chip {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  background-color: #e5471a;
+  color: #ffffff;
+}
+
+.peserta-chip.winner {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+.riwayat-box {
+  background-color: #f8fafc;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.riwayat-box h4 {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin-bottom: 8px;
+}
+
+.riwayat-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: #475569;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.riwayat-item:last-child {
+  border-bottom: none;
+}
+
+.arisan-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-color);
+}
+
+.btn-kocok {
+  flex: 1;
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  color: #ffffff;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.btn-kocok:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.btn-kocok:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.checkbox-list {
+  max-height: 190px;
+  overflow-y: auto;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+.checkbox-item input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary-color);
+}
+
+/* Form Kontrol di dalam Modal */
+.arisan-page .modal-content select,
+.arisan-page .modal-content input[type='text'],
+.arisan-page .modal-content input[type='number'] {
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.arisan-page .modal-content select:focus,
+.arisan-page .modal-content input:focus {
+  border-color: var(--primary-color);
+}

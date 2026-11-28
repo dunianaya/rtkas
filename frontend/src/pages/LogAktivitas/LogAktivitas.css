@@ -1,0 +1,62 @@
+.log-page {
+  padding: 20px;
+}
+
+.log-table-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+}
+
+.log-badge-action {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.log-badge-action.CREATE {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.log-badge-action.UPDATE {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.log-badge-action.DELETE {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.log-badge-action.LOGIN {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.log-badge-action.APPROVE {
+  background: #e0f2f1;
+  color: #00796b;
+}
+
+.log-badge-action.REJECT {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.log-badge-action.CLOSING {
+  background: #fbe9e7;
+  color: #d84315;
+}
+
+.log-badge-action.SOS {
+  background: #ffcdd2;
+  color: #b71c1c;
+}
+

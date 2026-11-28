@@ -1,0 +1,262 @@
+/* ===== Toggle Mode Tampilan di TopHeader ===== */
+.top-header-view-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  background-color: #fff7ed;
+  border: 1px solid #fed7aa;
+  color: #9a3412;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.top-header-view-toggle:hover {
+  background-color: #ffedd5;
+  border-color: #fdba74;
+}
+
+/* ============================================================
+   MODE CLASSIC — tampilan minimalist untuk lansia / orang tua
+   Fungsi 100% sama dengan Normal; hanya tampilan yang disederhanakan:
+   - Grafik & dekorasi disembunyikan
+   - Font & tombol lebih besar
+   - Desain flat (tanpa bayangan, radius besar, gradasi)
+   - Layout lebih lega & mudah dibaca
+   Diaktifkan lewat class `.view-classic` pada .app-shell (localStorage).
+   ============================================================ */
+
+.view-classic {
+  /* Font dasar lebih besar */
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+/* 1. Sembunyikan elemen dekoratif / tidak perlu */
+.view-classic .section-charts,
+.view-classic .charts-grid,
+.view-classic .stat-icon,
+.view-classic .page-header .badge,
+.view-classic .quick-action-btns .action-emoji,
+.view-classic .arisan-stats,
+.view-classic .sidebar-toggle,
+.view-classic .floating-menu-btn,
+.view-classic .top-header-logo {
+  display: none !important;
+}
+
+/* 2. Heading & teks lebih besar */
+.view-classic .page-header h2 {
+  font-size: 1.7rem;
+}
+
+.view-classic .page-header p,
+.view-classic .stat-label,
+.view-classic .text-sub {
+  font-size: 1rem;
+}
+
+.view-classic .quick-actions-card h3,
+.view-classic .surat-table-card h3,
+.view-classic .empty-card p,
+.view-classic .empty-text,
+.view-classic .loading-text {
+  font-size: 1.15rem;
+}
+
+/* 3. Kartu: flat, border jelas, tanpa bayangan */
+.view-classic .stat-card,
+.view-classic .quick-actions-card,
+.view-classic .surat-table-card,
+.view-classic .kas-summary-grid .kas-card,
+.view-classic .arisan-card,
+.view-classic .persetujuan-card,
+.view-classic .warga-table-card,
+.view-classic .galang-dana-card,
+.view-classic .campaign-card,
+.view-classic .shift-card,
+.view-classic .kegiatan-card,
+.view-classic .pengaturan-card {
+  border: 2px solid #d6c3b3;
+  border-radius: 10px;
+  box-shadow: none;
+  background: #ffffff;
+}
+
+/* 4. Kartu statistik: satu kolom besar, teks rata kiri */
+.view-classic .stats-grid {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.view-classic .stat-card {
+  display: flex;
+  align-items: center;
+  padding: 18px 20px;
+}
+
+.view-classic .stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* 5. Tombol aksi cepat: vertikal, huruf besar, area sentuh lebar */
+.view-classic .quick-action-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.view-classic .btn-action {
+  flex: none;
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 16px 20px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  border: 2px solid #e5ceb7;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: none;
+}
+
+.view-classic .btn-action small {
+  font-size: 0.95rem;
+}
+
+/* 6. Tombol global lebih besar & area sentuh lega */
+.view-classic .btn-primary,
+.view-classic .btn-secondary,
+.view-classic .btn-success,
+.view-classic .btn-danger,
+.view-classic .btn-approve,
+.view-classic .btn-reject {
+  padding: 13px 22px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.view-classic .btn-sm,
+.view-classic .btn-danger-sm,
+.view-classic .btn-del-sm,
+.view-classic .btn-add-peserta,
+.view-classic .btn-kocok,
+.view-classic .btn-emergency-toggle {
+  padding: 10px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* 7. Form input lebih besar */
+.view-classic .form-group input,
+.view-classic .form-group select,
+.view-classic .form-group textarea,
+.view-classic input,
+.view-classic select,
+.view-classic textarea {
+  font-size: 1.1rem;
+  padding: 12px 14px;
+  border: 2px solid #d6c3b3;
+  border-radius: 8px;
+}
+
+.view-classic label {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* 8. Tabel: font besar & padding lega */
+.view-classic .custom-table th {
+  font-size: 1rem;
+  padding: 14px 12px;
+}
+
+.view-classic .custom-table td {
+  font-size: 1.05rem;
+  padding: 14px 12px;
+}
+
+/* 9. Sidebar: label selalu terlihat, item lebih besar */
+.view-classic .sidebar {
+  width: 260px;
+}
+
+/* Jaga-jaga jika sidebar masih berstatus collapsed */
+.view-classic .sidebar.collapsed {
+  width: 260px;
+  padding: 16px 14px;
+}
+
+.view-classic .sidebar.collapsed .sidebar-label {
+  display: inline;
+}
+
+.view-classic .sidebar.collapsed .sidebar-link,
+.view-classic .sidebar.collapsed .sidebar-logout {
+  justify-content: flex-start;
+  padding: 13px 18px;
+  gap: 12px;
+}
+
+.view-classic .sidebar-link {
+  padding: 13px 18px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  gap: 12px;
+}
+
+/* 10. TopHeader: label mode & nama lebih besar */
+.view-classic .top-header-title,
+.view-classic .top-header-user {
+  font-size: 1rem;
+}
+
+.view-classic .top-header-mode,
+.view-classic .top-header-view-toggle {
+  font-size: 0.95rem;
+  padding: 8px 16px;
+}
+
+/* 11. Konten utama lebih lega */
+.view-classic .main-content {
+  padding: 28px 26px;
+  max-width: 1000px;
+}
+
+/* 12. Badge status lebih besar */
+.view-classic .badge {
+  font-size: 0.85rem;
+  padding: 6px 12px;
+}
+
+/* 13. Modal: sederhana & besar */
+.view-classic .modal-content {
+  border-radius: 10px;
+  border: 2px solid #d6c3b3;
+  box-shadow: none;
+  padding: 28px;
+}
+
+.view-classic .modal-content h3 {
+  font-size: 1.4rem;
+}
+
+/* 14. Progress bar galang dana tetap ada (informatif) tapi lebih tebal */
+.view-classic .progress-bar,
+.view-classic .campaign-progress-bar {
+  height: 16px;
+  border-radius: 8px;
+}
+
+/* Layar kecil: sidebar off-canvas normal, tapi label tetap tampil */
+@media (max-width: 900px) {
+  .view-classic .sidebar,
+  .view-classic .sidebar.collapsed {
+    width: 260px;
+  }
+}
