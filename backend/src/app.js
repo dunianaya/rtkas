@@ -65,8 +65,12 @@ app.use('/api', apiRouter);
 app.use('/rtkas/api', apiRouter);
 
 // Pastikan /rtkas (tanpa trailing slash) diarahkan ke /rtkas/ agar relative assets './' tepat
-app.get('/rtkas', (req, res) => {
-  res.redirect(301, '/rtkas/');
+app.use('/rtkas', (req, res, next) => {
+  const [pathname, search] = req.originalUrl.split('?');
+  if (pathname === '/rtkas') {
+    return res.redirect(301, `/rtkas/${search ? `?${search}` : ''}`);
+  }
+  next();
 });
 
 // Static frontend build (jika ada di folder public/)

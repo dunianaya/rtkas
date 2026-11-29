@@ -128,7 +128,13 @@ const SuratList = () => {
 
   const handleDownload = (surat) => {
     if (surat.pdfUrl) {
-      window.open(surat.pdfUrl, '_blank');
+      const url =
+        typeof window !== 'undefined' &&
+        window.location.pathname.startsWith('/rtkas') &&
+        surat.pdfUrl.startsWith('/storage')
+          ? `/rtkas${surat.pdfUrl}`
+          : surat.pdfUrl;
+      window.open(url, '_blank');
     } else {
       alert('File PDF belum tersedia');
     }

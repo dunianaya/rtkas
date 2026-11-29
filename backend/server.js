@@ -10,10 +10,10 @@ const registerPanicHandler = require('./src/sockets/panicSocket');
 const PORT = process.env.PORT || 5000;
 const server = http.createServer(app);
 
-// Inisialisasi Socket.io
+// Inisialisasi Socket.io (mengizinkan akses dari origin proxy Apache/LAN/publik)
 const io = new Server(server, {
   cors: {
-    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+    origin: true,
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     credentials: true,
   },
