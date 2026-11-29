@@ -29,5 +29,4 @@ Thumbs.db
 .idea/
 
 # Personal prompt & notes (tidak ikut di-push ke GitHub)
-prompt.md
 .be.txt
